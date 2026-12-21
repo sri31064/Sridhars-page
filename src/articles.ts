@@ -244,4 +244,59 @@ export const weeklySets: WeeklySet[] = [
       },
     ],
   },
+  {
+    week: 5,
+    articles: [
+      {
+        title:
+          "Aqueous corrosion of additively manufactured multi principal element alloys: a critical review",
+        url: "https://www.nature.com/articles/s41529-025-00701-8",
+        topic: "New materials & alloys",
+        source: "npj Materials Degradation (Nature)",
+        year: 2025,
+        summary:
+          "Multi-principal element alloys (MPEAs), including high-entropy alloys, are attractive for harsh service because their compositions can be tuned for strength and corrosion resistance. This open-access review focuses on how additive manufacturing changes that corrosion performance by altering grain size, phase distribution, and local nano-chemistry. It compares laser powder bed fusion, directed energy deposition, and electron beam melting, showing where as-built microstructures help or harm aqueous corrosion resistance. The authors summarise results across different corrosive environments and highlight the role of defects, segregation, and post-processing. It is a useful guide for judging when 3D-printed advanced alloys are ready for corrosion-critical applications.",
+      },
+      {
+        title:
+          "Corrosion and Environment-Assisted Degradation of Natural Gas Pipeline Steels: A Mechanism-Based Taxonomy, Critical Evidence Synthesis and Conceptual Integrity Assessment",
+        url: "https://www.mdpi.com/2075-4701/16/12/1406",
+        topic: "Corrosion mechanisms",
+        source: "Metals (MDPI)",
+        year: 2026,
+        summary:
+          "Natural gas pipeline steels can fail through several overlapping corrosion and cracking mechanisms, and the evidence is not always easy to interpret. This open-access critical review compares field, laboratory, and modelling studies across soil corrosion, coating shielding, cathodic protection, AC/DC interference, wet CO2/H2S corrosion, microbiologically influenced corrosion, and hydrogen-assisted cracking. It highlights recurring diagnostic traps, such as assuming stronger cathodic polarization always reduces damage or that microbial abundance alone proves a corrosion mechanism. The authors organise the evidence into a mechanism-based taxonomy and a conceptual integrity-assessment flowchart. The result is a practical framework for more defensible pipeline damage diagnosis and integrity decisions.",
+      },
+      {
+        title:
+          "Internal Corrosion of Supercritical CO2 Pipelines: Integrated Influencing Factors, Mitigation Strategies, and Future Perspectives",
+        url: "https://www.mdpi.com/2076-3417/16/10/4943",
+        topic: "Corrosion mechanisms",
+        source: "Applied Sciences (MDPI)",
+        year: 2026,
+        summary:
+          "Carbon capture and storage (CCS) systems depend on pipelines that can move dense or supercritical CO2 safely over long distances. This open-access review examines why internal corrosion remains a major integrity concern, noting that corrosion accounts for about 45% of reported CO2 pipeline failures. It explains how impurities such as water, SOx, NOx, H2S, and O2 interact with temperature, pressure, and flow to drive corrosion in supercritical CO2 service. Mitigation options including material selection, dehydration, impurity control, and corrosion inhibitors are compared. The paper also sets out research gaps that need to be closed before CO2 pipeline transport can be scaled up with confidence.",
+      },
+      {
+        title:
+          "A Review of Eddy Current In-Line Inspection Technology for Oil and Gas Pipelines",
+        url: "https://www.mdpi.com/2227-9717/14/2/247",
+        topic: "Pipeline integrity",
+        source: "Processes (MDPI)",
+        year: 2026,
+        summary:
+          "In-line inspection tools are central to finding pipeline defects before they become leaks or ruptures. This open-access review explains the principles of eddy current testing (ECT) and compares five practical variants: conventional, multi-frequency, remote-field, pulsed, and array eddy current methods. It evaluates how each method detects defects, what its technical limits are, and where it fits alongside other inspection technologies. The authors pay particular attention to challenges such as lift-off effects, signal interpretation, and inspection of complex pipeline conditions. The review is a clear introduction to where eddy-current inspection can strengthen oil and gas pipeline integrity programmes.",
+      },
+      {
+        title:
+          "Equinor – Sleipner B – investigation of fire",
+        url: "https://havtil.no/en/supervision/investigation-reports/2025/equinor--sleipner-b--investigation-of-fire/",
+        topic: "Incidents & safety",
+        source: "Norwegian Ocean Industry Authority (Havtil)",
+        year: 2025,
+        summary:
+          "On 22 October 2024, a fire broke out in the high-voltage room of Equinor's Sleipner B offshore production platform while no personnel were on board. Havtil's investigation report describes how smoke alarms led to emergency response actions, shutdown and depressurisation, but also how attempts to restore power were followed by renewed smoke development. The direct cause was uncertain, though the most likely cause was assessed as an electrical fault in a variable speed drive. Havtil identified serious regulatory breaches, including deficient risk management, emergency handling, and facility-specific training, and issued Equinor with an order. It is a recent offshore case study in fire response, decision-making, and barrier management.",
+      },
+    ],
+  },
 ];
