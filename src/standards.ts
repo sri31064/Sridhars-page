@@ -89,6 +89,10 @@ export const standards: Standard[] = [
         oisd("OISD-STD-226"),
         oisd("OISD-STD-188"),
         oisd("OISD-STD-233"),
+        oisd(
+          "OISD SOP: Standard operating procedure for integrity assessment of Petroleum and Natural Gas pipelines",
+          "https://www.scribd.com/document/469335476/Oisd-Sop-Pipeline",
+        ),
       ],
       description:
         "OISD's pipeline standards cover integrity management of cross-country liquid and gas pipelines, corrosion monitoring, and inspection of non-piggable onshore lines.",

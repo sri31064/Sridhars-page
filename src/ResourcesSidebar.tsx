@@ -3,7 +3,7 @@ import { standards, standardUrl } from "./standards";
 export default function ResourcesSidebar() {
   return (
     <aside className="resources">
-      <h2 className="resources-heading">Resources</h2>
+      <h2 className="resources-heading">Resources- only reference</h2>
       <p className="resources-intro">
         Key API standards for materials, corrosion, and equipment integrity,
         paired with the closest OISD documents on the same subject. Each link
